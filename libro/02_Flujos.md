@@ -51,23 +51,25 @@ Hungr et al. {cite}`hungr_review_2001` y Oldrich Hungr, Leroueil, & Picarelli {c
 
 Otras clasificaciones de mezclas de sedimentos y agua usan el término inundación súbita en un sentido general, para denominar flujos de alta descarga en corrientes que drenan cuencas hidrográficas pequeñas y de fuerte pendiente. El Servicio Geológico de los Estados Unidos (USGS por sus siglas en ingles), basado en Crosta et al. {cite}`crosta_classif_2003` y Jakob & Hungr {cite}`jakob_hungr_2005`, dividen las inundaciones súbitas en tres tipos de flujos: flujos de agua, flujos hiperconcentrados y flujos de escombros. En los flujos de agua, la cantidad de sedimento suspendido es insuficiente para afectar el comportamiento del agua, mientras que en los flujos hiperconcentrados la cantidad de sedimentos cambia significativamente las propiedades del fluido y los mecanismos de transporte, y los flujos de escombros se consideran cuando la mezcla de agua y sedimentos se convierte en una mezcla capaz de soportar partículas de tamaño grava en suspensión incluso a baja velocidad o estático. Gaume et al. {cite}`gaume_2004` utilizan la misma clasificación del USGS para clasificar las inundaciones súbitas que ocurren en Europa, pero proponen usar el término inundación de escombros en lugar de flujos hiperconcentrados.
 
-Tabla Estadísticas de las características morfométricas de cuencas y abanicos dominados por coluviones, flujos de escombros y crecidas. Tomado de de Haas et al. {cite}`haas_1900a`
+Tabla Estadísticas de las características morfométricas de cuencas y abanicos dominados por coluviones, flujos de escombros y crecidas. Tomado de de Haas et al. {cite}`de_haas_2024`
 
 | **Tipo de cuenca**       | **Área de la cuenca** (km²) | **Relieve de la cuenca** (m) | **Relación de Melton**       | **Relación de relieve** | **Área del abanico** (km²)  | **Pendiente del abanico** (°) |
 |--------------------------|-----------------------------|------------------------------|------------------------------|-------------------------|-----------------------------|-------------------------------|
-| Colluvium-dominated   | 0.01 (0.005–0.04)           | 179 (124–277)                | 1.59 (1.3–2.0)               | 0.73                    | 0.74 (0.22–2.9)            | 9.8 (6.1–14.0)                |
-| Debris-flow dominated | 0.74 (0.22–2.9)           | 905 (484–1377)               | 0.88 (0.64–1.18)             | 0.64–0.86               | 0.05 (0.03–0.14)           | 3.2 (1.3–6.7)                 |
-| Flood-dominated     | 15.3 (3.8–41.2)             | 1414 {cite}`dehaas_fans_2018`              | 0.32 (0.23–0.49)             | 0.53                    | 0.009 (0.004–0.02)         | 37.4 (26.7–42.3)              |
+| Colluvium-dominated   | 0.01 (0.005–0.04)           | 179 (124–277)                | 1.59 (1.3–2.0)               | 0.73 (0.64–0.86)        | 0.009 (0.004–0.02)          | 37.4 (26.7–42.3)              |
+| Debris-flow dominated | 0.74 (0.22–2.9)             | 905 (484–1377)               | 0.88 (0.64–1.18)             | 0.53 (0.43–0.66)        | 0.06 (0.03–0.11)            | 9.8 (6.1–14.0)                |
+| Flood-dominated       | 15.3 (3.8–41.2)             | 1414 (957–2034)              | 0.32 (0.23–0.49)             | 0.21 (0.11–0.31)        | 0.05 (0.03–0.14)            | 3.2 (1.3–6.7)                 |
+
+Valores expresados como mediana (percentil 25 a percentil 75).
 
 
 
-En cuanto a los flujos tipo torrentes de escombros, considerados por diferentes autores en sus clasificaciones, Aulitzky {cite}`rovan_1980` los diferencia entre torrentes de flujo de escombros y torrentes de flujo de lodos, donde los torrentes de flujos escombros, considerados como una forma de flujos de escombros canalizados cuando se presentan como resultado de enjambre de movimientos en masa {cite}`sterling_2007`, corresponden a flujos viscosos no newtonianos con pulsos y velocidades que alcanzan los 30 m/s, y los torrentes de inundación de escombros como flujos viscosos sin pulsos y que alcanzan velocidades menores y menor capacidad de transporte, que se caracterizan por la ausencia de material fino, y la presencia de escombros de origen orgánico y grandes dimensiones {cite}`slaymaker_1988`.
+En cuanto a los flujos tipo torrentes de escombros, considerados por diferentes autores en sus clasificaciones, Aulitzky {cite}`aulitzky_1980` los diferencia entre torrentes de flujo de escombros y torrentes de flujo de lodos, donde los torrentes de flujos escombros, considerados como una forma de flujos de escombros canalizados cuando se presentan como resultado de enjambre de movimientos en masa {cite}`sterling_2007`, corresponden a flujos viscosos no newtonianos con pulsos y velocidades que alcanzan los 30 m/s, y los torrentes de inundación de escombros como flujos viscosos sin pulsos y que alcanzan velocidades menores y menor capacidad de transporte, que se caracterizan por la ausencia de material fino, y la presencia de escombros de origen orgánico y grandes dimensiones {cite}`slaymaker_1988`.
 
 Todas estas clasificaciones de mezclas de agua y sedimentos tienen una escala continua de estos dos materiales; sin embargo, no incluyen un término que pueda traducirse literalmente como avenida torrencial. Por el contrario, utilizan diferentes términos como inundación súbita, flujo de escombros, inundación de escombros, torrente de escombros, los cuales son correlacionables según las descripciones proporcionadas a fenómenos descritos en nuestro país como avenidas torrenciales. 
 
-Diez-Herrero et al. {cite}`michalewicz_2025` define las avenidas torrenciales como una llegada de caudal desde aguas arriba hacia la posición del observador, que se producen de forma súbita, brusca e impetuosa, características de pequeñas cuencas torrenciales de montañas.
+Díez-Herrero et al. {cite}`diez_herrero_2008` definen las avenidas torrenciales como una llegada de caudal desde aguas arriba hacia la posición del observador, que se producen de forma súbita, brusca e impetuosa, características de pequeñas cuencas torrenciales de montañas.
 Diferencia este fenómeno de aquel que denomina crecidas de acuerdo a las causas que originan el aumento de caudal. Las crecidas se dan por precipitaciones espacialmente amplias y de larga duración en grandes cuencas, mientras que las avenidas se originan por precipitaciones intensas y concentradas, orográficas y/o convectivas, roturas de presas naturales o artificiales, inadecuado funcionamiento de estructuras hidráulicas, o fusión repentina de nieve o hielo inducida por actividad volcánica (lahares).
-French & Holt {cite}`michalewicz_2025` diferencian fenómenos que denominan inundaciones súbitas como inundaciones resultado de lluvias intensas en áreas pequeñas en un corto período de tiempo, generalmente menos de 6 horas, que suben y bajan con bastante rapidez, de lasinundaciones fluviales, las cuales corresponden al ascenso de un río a una elevación tal que se desbordan sus bancos naturales causando daños. 
+French & Holt {cite}`french_holt_1989` diferencian fenómenos que denominan inundaciones súbitas como inundaciones resultado de lluvias intensas en áreas pequeñas en un corto período de tiempo, generalmente menos de 6 horas, que suben y bajan con bastante rapidez, de las inundaciones fluviales, las cuales corresponden al ascenso de un río a una elevación tal que se desbordan sus bancos naturales causando daños. 
 El Servicio Climático de los Estados Unidos {cite}`gee_2005a` define inundaciones súbitas como una inundación causada por lluvias intensas o excesivas en un corto período de tiempo, generalmente menos de 6 horas. 
 La IAHS-UNESCO-WMO {cite}`biswas_1976` define inundaciones súbitas como una inundación de corta duración con una descarga pico relativamente alta. 
 En Australia, las inundaciones que ocurren en 6 horas o menos después de la lluvia, se definen como inundaciones súbitas {cite}`cosamalon_2016`. 
@@ -232,4 +234,25 @@ Estudios sedimentológicos recientes basados en depósitos de campo han permitid
 
 Estos criterios de campo —ángulo y orientación de la imbricación de clastos, contenido de materia orgánica y tipo de facies— resultan particularmente útiles para la reconstrucción de eventos históricos y la clasificación genética de depósitos antiguos o no instrumentados, complementando los criterios morfométricos e hidrológicos descritos en las secciones anteriores.
 
+## Tipos de inundación de detritos
 
+Church y Jakob {cite}`church_jakob_2020` propusieron distinguir las inundaciones de detritos según su origen, porque de él dependen el caudal pico y la magnitud esperable.
+
+| Tipo | Origen |
+|---|---|
+| 1 | Movilización generalizada del lecho durante una creciente de origen meteorológico |
+| 2 | Dilución de un flujo de detritos aguas abajo, que mantiene una alta concentración de sedimentos |
+| 3 | Creciente por rotura de una presa natural o artificial |
+
+## ¿Dónde ocurren?
+
+Un flujo torrencial requiere sedimento disponible, cauces de fuerte pendiente y agua {cite}`takahashi_debrisflow_2014`. Esas condiciones se presentan en ambientes muy distintos, y cada uno imprime un comportamiento propio {cite}`kaitna_causes_2024,vallance_2024,gartner_2024,arango_cascades_2025`.
+
+| Ambiente | Agua | Sedimento | Rasgo distintivo |
+|---|---|---|---|
+| Montaña tropical | Lluvia convectiva sobre suelo húmedo | Suelo residual, bloques y movimientos en masa múltiples | Cascada entre ladera y cauce |
+| Alpino y glaciar | Tormentas, deshielo, vaciado de lagos | Morrenas, derrubios y roca | Frentes de bloques y represamientos |
+| Volcánico | Erupción, lluvia, lago cratérico | Piroclastos | Lahares que recorren decenas a cientos de kilómetros |
+| Quemado y árido | Lluvia intensa con escorrentía | Ceniza y material suelto | Inicio por escorrentía |
+
+A escala mundial se recopilaron 213 flujos de detritos fatales entre 1950 y 2011, con 77 779 víctimas, y solo en 2019 se registraron 72 eventos con 1628 víctimas {cite}`prakash_2024`. En Colombia la región Andina concentra el 59 % de los registros de avenidas torrenciales {cite}`aristizabal_definicion_2020`.

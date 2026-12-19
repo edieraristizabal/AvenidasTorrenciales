@@ -10,7 +10,13 @@ parts:
     - file: 02_Flujos
     - file: 02_Entrainment
     - file: 02_Hidrometeorologia
-  - caption: "Parte II: Reología y Dinámica"
+    - file: 02_EvidenciasCampo
+  - caption: "Parte II: Cuencas torrenciales"
+    chapters:
+    - file: C01_Morfometria
+    - file: C02_RespuestaHidrologica
+    - file: C03_Conectividad
+  - caption: "Parte III: Reología y Dinámica"
     chapters:
     - file: 03b_EvolucionModelos
     - file: 03_Ecuaciones
@@ -18,7 +24,7 @@ parts:
     - file: 04_ModelosReologicos
     - file: 05_DosFases
     - file: 07_Routing
-  - caption: "Parte III: Modelos Numéricos"
+  - caption: "Parte IV: Modelos Numéricos"
     chapters:
     - file: 08_Flow-R
     - file: 09_OpenLisem
@@ -31,7 +37,7 @@ parts:
     - file: 16_Iber_NNF
     - file: 17_FLO2D
     - file: 18_HECRAS
-  - caption: "Parte IV: Aplicación normativa en Colombia"
+  - caption: "Parte V: Aplicación normativa en Colombia"
     chapters:
     - file: 21_GuiaSGC
   - caption: "Referencias"

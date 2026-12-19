@@ -31,8 +31,15 @@ Contenido del libro (orden de `libro/_toc.yml`; el título es el primer encabeza
 - `02_Flujos`: Qué son las Avenidas torrenciales?
 - `02_Entrainment`: Incorporación de sedimentos (Entrainment)
 - `02_Hidrometeorologia`: La Lluvia como factor detonante
+- `02_EvidenciasCampo`: Evidencias de campo
 
-**Parte II: Reología y Dinámica**
+**Parte II: Cuencas torrenciales**
+
+- `C01_Morfometria`: Morfometría de cuencas torrenciales
+- `C02_RespuestaHidrologica`: Respuesta hidrológica de la cuenca
+- `C03_Conectividad`: Conectividad de sedimentos
+
+**Parte III: Reología y Dinámica**
 
 - `03b_EvolucionModelos`: Evolución histórica de los modelos de flujos
 - `03_Ecuaciones`: Ecuaciones de Saint-Venant y técnicas numéricas de solución
@@ -41,7 +48,7 @@ Contenido del libro (orden de `libro/_toc.yml`; el título es el primer encabeza
 - `05_DosFases`: Modelos de dos fases (granular-fluido):
 - `07_Routing`: Modelos de propagacion
 
-**Parte III: Modelos Numéricos**
+**Parte IV: Modelos Numéricos**
 
 - `08_Flow-R`: Flow-R
 - `09_OpenLisem`: OpenLISEM
@@ -55,7 +62,7 @@ Contenido del libro (orden de `libro/_toc.yml`; el título es el primer encabeza
 - `17_FLO2D`: FLO-2D
 - `18_HECRAS`: HEC-RAS
 
-**Parte IV: Aplicación normativa en Colombia**
+**Parte V: Aplicación normativa en Colombia**
 
 - `21_GuiaSGC`: Metodología del Servicio Geológico Colombiano
 
@@ -176,6 +183,12 @@ References are managed via [references.bib](references.bib) (BibTeX). In-text ci
 
 Cada cambio al repositorio se anota aquí, el más reciente primero, con el formato `- **AAAA-MM-DD**: qué se cambió y por qué (archivos principales).` Esta sección es la memoria del curso entre sesiones: leerla antes de empezar a trabajar.
 
+- **2026-12-19**: Libro reorganizado en cinco partes: nueva Parte II «Cuencas torrenciales» (`C01_Morfometria`, `C02_RespuestaHidrologica`, `C03_Conectividad`) y capítulo `02_EvidenciasCampo` al final de la Parte I. Se completaron `02_Flujos` (tipos de inundación de detritos, dónde ocurren), `02_Hidrometeorologia` (umbrales), `02_Entrainment` (leyes de erosión) y `07_Routing` (volumen, ángulo de sombra, criterio de Melton con longitud). Referencias nuevas en `references.bib` tomadas de Crossref.
+- **2026-12-19**: Correcciones al libro: fórmulas de números adimensionales (`04_TiposFlujos.md`, según la tabla 4.1 de Jakob et al. 2024), tabla morfométrica (`02_Flujos.md`, según la tabla 2.2 del mismo libro), periodo del inventario de avenidas torrenciales (1921 a febrero de 2018), citas de Díez-Herrero, French y Holt y Aulitzky, y autores y títulos de los capítulos de 2024 en `references.bib`. Pendiente: verificar las entradas `@misc` del `.bib` (214 de 347), varias parecen de relleno.
+- **2026-12-19**: Videos de YouTube con error de configuración del reproductor (error 153): ocurre al abrir `html/AvenidasTorrenciales.html` desde el disco (`file://`); en ese caso ahora se muestra una miniatura que abre el video en YouTube. Con servidor (`python -m http.server`) o en GitHub Pages el reproductor queda incrustado.
+- **2026-12-19**: Programa del curso (`Programa_AvenidasTorrenciales.tex` y PDF) actualizado según la presentación: datos generales, enlaces (Classroom, GitHub, página, libro, diapositivas), contenido en 12 secciones, salida de campo de 2 días y 1 noche y bibliografía; se agregó `html/images/unal2.png` para que compile sin rutas externas. Pendiente: la evaluación queda «Por definir».
+- **2026-12-19**: En la presentación, los enlaces del curso y la portada del libro quedan en una sola diapositiva, y la salida de campo pasa a 2 días y 1 noche (el formato oficial de la asignatura todavía dice 3 días y 2 noches).
+- **2026-12-19**: Presentación `html/AvenidasTorrenciales.html` reorganizada en 12 secciones (introducción, definición y clasificación, dónde ocurren, multiamenaza, respuesta de la cuenca, morfometría, lluvia y umbrales, entrainment, modelación, propagación, evidencias de campo y guía del SGC), con cita por diapositiva y lista de referencias. Se retiraron las secciones de riesgo y mitigación (quedan en el historial de git) y se agregó `html/images/portada_libro.jpg`. Enlace de Classroom agregado. Pendientes: fuente original de 17 figuras marcadas como «por confirmar». Sin push.
 - **2026-10-25**: `README.md` con la sección "Enlaces del curso" (página, presentación y libro publicados) y el enlace a la página personal https://edieraristizabal.github.io/. Se reemplazó el texto, que era una copia del README de Cartografía Geotécnica, por la descripción del curso de Avenidas Torrenciales.
 - **2026-10-25**: Primer `git push -u origin main` al repositorio nuevo de GitHub; el Action terminó con éxito y creó la rama `gh-pages`.
 - **2026-10-24**: Interfaz en español: `_layouts/default.html` traducido ("Ver el proyecto en GitHub", "Este proyecto es mantenido por", `lang` = es), reemplaza el texto en inglés del tema minimal de Jekyll; `language: es` en `libro/_config.yml` para la interfaz del libro.

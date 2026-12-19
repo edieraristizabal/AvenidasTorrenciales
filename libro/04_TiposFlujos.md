@@ -147,20 +147,20 @@ $\rho$: densidad del flujo. $V$: velocidad. $L$: altura del flujo. $\mu$: viscos
 
 * Re > 2000–4000: régimen turbulento → la disipación turbulenta domina, apropiado para flujos rápidos y diluidos.
 
-**Número de Savage (Sav)**. Relaciona energía cinética de partículas con presiones de confinamiento. Detecta flujo dispersivo granular. Muy útil para distinguir entre núcleo fangoso (Sav bajo) y cabeza de bloques (Sav alto) en un debris flow.
+**Número de Savage ($N_S$)**. Relaciona los esfuerzos por colisión entre granos con los esfuerzos friccionales debidos al confinamiento. Detecta flujo dispersivo granular. Muy útil para distinguir entre núcleo fangoso (Sav bajo) y cabeza de bloques (Sav alto) en un debris flow.
 
-$Sav=\frac{\dot{\gamma}⋅𝑑}{(𝑃/𝜌_𝑠)^{1/2}}$
+$N_S=\dfrac{\rho_s\,\dot{\gamma}^2\,\delta^2}{(\rho_s-\rho_f)\,g\,H}$
 ​
  
-$\dot{\gamma}$: tasa de deformación. $d$: tamaño medio de grano. $P$: presión normal (típicamente $\sim \rho g h$). $\rho_s$: densidad de sólidos.
+$\dot{\gamma}$: tasa de deformación. $\delta$: tamaño característico de grano. $\rho_s$: densidad de sólidos. $\rho_f$: densidad del fluido. $g$: gravedad. $H$: espesor del flujo.
 
-* Sav ≫ 1: flujo dispersivo/granular inercial, choques frecuentes → aplicar modelo de Bagnold o término cuadrático dispersivo.
+* $N_S > 0.1$: flujo dispersivo/granular inercial, choques frecuentes → aplicar modelo de Bagnold o término cuadrático dispersivo.
 
-* Sav ≪ 1: partículas confinadas, sin dispersión → flujo cohesivo o tipo lodo.
+* $N_S < 0.1$: partículas confinadas, sin dispersión → flujo cohesivo o tipo lodo.
 
 **Número de Froude (Fr)**. Indica la relación entre velocidad y gravedad. Clasifica flujo como subcrítico, crítico o supercrítico. En flujos de escombros: Fr > 1 suele asociarse a frentes dispersivos y rápidos → apropiado usar Voellmy o dispersivo.
 
-$Fr=\frac{𝑉𝑔⋅ℎ}{V}$
+$Fr=\dfrac{V}{\sqrt{g\,h}}$
 ​
  
 $V$: velocidad del flujo. $g$: gravedad. $h$: espesor del flujo
@@ -177,10 +177,10 @@ $St=\frac{𝜌𝑠⋅𝑑^2⋅\dot{\gamma}}{𝜇}$
 
 | Número adimensional                        | Fórmula                                               | Descripción                                                                                                      | Valores típicos o umbrales                                              |
 |---------------------------------------------|-------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
-| **Número de Froude**                       | Fr = √(u / gH)                                       | Relación entre la fuerza inercial y la fuerza gravitacional                                                     | <1: domina la gravedad<br>>1: domina la inercia                        |
-| **Número de Reynolds**                     | NRe = ρ₀H(gL)¹ᐟ² / µf                               | Relación entre la fuerza inercial y la fuerza viscosa                                                           | <500: flujo laminar<br>500–12,500: flujo transicional<br>>12,500: turbulento |
-| **Número de difusión de presión de poros** | NP = (L/g)¹ᐟ² µf H² / (kE)                           | Relación entre la escala temporal del flujo y la difusión normal al talud de la presión positiva del fluido de poros | -                                                                       |
-| **Número inercial**                        | I = √(γ δ ̇P / ρ₀)                                   | Relación entre el esfuerzo inercial y el esfuerzo de confinamiento                                              | 1 × 10⁻⁵ – 1 × 10⁻¹ *(rango típico en flujos de detritos naturales)* {cite}`jerolmack_2019` |
-| **Número de Savage**                       | NS = (ρs – ρf) / ρs                                  | Relación entre el esfuerzo colisional y el esfuerzo por fricción                                                | <0.1: domina el esfuerzo por fricción<br>>0.1: domina el esfuerzo colisional |
-| **Número de Bagnold**                      | NB = (1 – vs) / vs                                    | Relación entre el esfuerzo colisional y el esfuerzo viscoso                                                     | <40: domina el esfuerzo viscoso<br>>450: domina el esfuerzo colisional |
-| **Número de fricción**                     | Nfric = (1 – vs) / vs · (ρs γ δ²) / µf               | Relación entre el esfuerzo por fricción y el esfuerzo viscoso                                                   | <100: domina el esfuerzo viscoso<br>>100: domina el esfuerzo por fricción |
+| **Número de Froude**                       | $Fr = u/\sqrt{gH}$ | Relación entre la fuerza inercial y la fuerza gravitacional                                                     | <1: domina la gravedad<br>>1: domina la inercia                        |
+| **Número de Reynolds**                     | $N_{Re} = \rho_0 H (gL)^{1/2}/\mu_f$ | Relación entre la fuerza inercial y la fuerza viscosa                                                           | <500: flujo laminar<br>500–12,500: flujo transicional<br>>12,500: turbulento |
+| **Número de difusión de presión de poros** | $N_P = \dfrac{(L/g)^{1/2}}{\mu_f H^2/(kE)}$ | Relación entre la escala temporal del flujo y la difusión normal al talud de la presión positiva del fluido de poros | -                                                                       |
+| **Número inercial**                        | $I = \dfrac{\dot{\gamma}\,\delta}{\sqrt{P/\rho_0}}$ | Relación entre el esfuerzo inercial y el esfuerzo de confinamiento                                              | 1 × 10⁻⁵ – 1 × 10⁻¹ *(rango típico en flujos de detritos naturales)* {cite}`jerolmack_2019` |
+| **Número de Savage**                       | $N_S = \dfrac{\rho_s \dot{\gamma}^2 \delta^2}{(\rho_s-\rho_f)\,gH}$ | Relación entre el esfuerzo colisional y el esfuerzo por fricción                                                | <0.1: domina el esfuerzo por fricción<br>>0.1: domina el esfuerzo colisional |
+| **Número de Bagnold**                      | $N_B = \dfrac{v_s}{1-v_s}\,\dfrac{\rho_s \dot{\gamma} \delta^2}{\mu_f}$ | Relación entre el esfuerzo colisional y el esfuerzo viscoso                                                     | <40: domina el esfuerzo viscoso<br>>450: domina el esfuerzo colisional |
+| **Número de fricción**                     | $N_{fric} = \dfrac{v_s}{1-v_s}\,\dfrac{(\rho_s-\rho_f)\,gH}{\dot{\gamma}\,\mu_f}$ | Relación entre el esfuerzo por fricción y el esfuerzo viscoso                                                   | <100: domina el esfuerzo viscoso<br>>100: domina el esfuerzo por fricción |

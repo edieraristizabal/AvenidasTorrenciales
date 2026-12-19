@@ -18,7 +18,7 @@ La incorporación de sedimento a lo largo del recorrido puede modificar drástic
 
 - **Lahar del Nevado del Ruiz, Colombia (1985)**: incrementó su volumen inicial entre 2 y 4 veces por la incorporación de material glaciar, depósitos volcánicos y sedimentos fluviales saturados a lo largo de los cauces del Lagunillas y del Chinchiná.
 - **Flujo de detritos de Mocoa, Colombia (2017)**: experimentó un factor de amplificación de volumen de aproximadamente 7,5 veces respecto a la masa deslizada inicialmente en las cabeceras de las quebradas Taruca y Mulato {cite}`trujillo_vela_2022`.
-- **Dolomitas, Italia (1997)**: un flujo de detritos iniciado con un volumen menor acumuló por arrastre en el canal un volumen final en el que el material incorporado representó cerca del 90 % del depósito total {cite}`kang_flume_2024`.
+- **Dolomitas, Italia (1997)**: un flujo de detritos iniciado con un volumen menor acumuló por arrastre en el canal un volumen final en el que el material incorporado representó cerca del 90 % del depósito total {cite}`kang_sediment_2024`.
 
 ### Mecanismos físicos de incorporación
 
@@ -34,3 +34,21 @@ Para representar este fenómeno en los modelos de propagación se han propuesto 
 - **Modelos empíricos/heurísticos**: prescriben una tasa de crecimiento volumétrico constante o una tasa de erosión específica definida a priori por el usuario, con base en observaciones de campo de eventos similares {cite}`mcdougall_2017_colloquium`.
 - **Modelos basados en procesos físicos (balance de fuerzas límite)**: calculan la profundidad o tasa de erosión instantánea a partir del balance entre el esfuerzo cortante basal aplicado por el flujo y la resistencia límite al corte del lecho erodible, asumiendo que el material erosionado se acelera instantáneamente hasta alcanzar la velocidad media del flujo.
 - **Formulaciones consistentes de conservación de momentum**: exigen que las ecuaciones incorporen no solo el balance de masa, sino también un término de producción de cantidad de movimiento inducido por la masa recién erosionada; de lo contrario, el modelo resulta físicamente inconsistente y subestima la disipación de energía del sistema. Un desarrollo reciente en esta línea es el número adimensional de *mobility scaling*, propuesto por Pudasaini y Krautblatter {cite}`pudasaini_krautblatter_2021`, que permite anticipar analíticamente el efecto del entrainment sobre la movilidad final del flujo.
+
+### Leyes de erosión
+
+El volumen final es la suma del volumen inicial y del incorporado a lo largo del recorrido {cite}`hungr_debrisflow_2005`:
+
+$$
+V_f = V_0 + \int_0^{L} E(x)\,dx
+$$
+
+donde $E(x)$ es el volumen incorporado por unidad de longitud.
+
+La ley empírica de crecimiento exponencial reparte la amplificación observada en una longitud de arrastre $S$ mediante una tasa de crecimiento $E_s = \ln(V_f/V_0)/S$, y la erosión local resulta proporcional a la profundidad y la velocidad del flujo {cite}`mcdougall_hungr_2005`. Es fácil de calibrar con casos observados, pero no predice dónde ni cuándo habrá erosión.
+
+Las leyes mecánicas obtienen la tasa de erosión del salto de esfuerzos en la base: $E = (\tau_1-\tau_2)/(\rho\,\bar{v})$, donde $\tau_1$ es el cortante que ejerce el flujo, $\tau_2$ la resistencia del lecho, $\rho$ la densidad y $\bar{v}$ la velocidad media {cite}`iverson_2012`. Una variante práctica supone que la profundidad erosionable crece 0,1 m por cada kPa de cortante por encima de un valor crítico de 1 kPa, con una tasa de 0,025 m/s {cite}`frank_2015`. Para mezclas de dos fases se han propuesto modelos que resuelven por separado la erosión de sólidos y fluido {cite}`pudasaini_fischer_2020`.
+
+El contenido de agua del lecho es decisivo: en experimentos a gran escala, un lecho húmedo desarrolló sobrepresiones de poros que aumentaron a la vez la masa y el momento del flujo {cite}`iverson_2011`. En otros casos el material incorporado frena el flujo, de modo que más volumen no siempre significa más alcance {cite}`pudasaini_krautblatter_2021`.
+
+Para una estimación por tramos, la guía del SGC adopta una relación entre la profundidad de erosión o depósito $D_j$ (m) y la pendiente $S_j$ (grados), $D_j = 0{,}133\,S_j - 2{,}49$, válida entre 4,5° y 18,7°, y suma el volumen como $V_c=\sum_j D_j W_j L_j$, con $W_j$ y $L_j$ el ancho y la longitud de cada tramo {cite}`sgc_avenidas_2026`.

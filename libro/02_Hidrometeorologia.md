@@ -31,6 +31,18 @@ Dos factores condicionan de forma importante los umbrales de esta cascada en amb
 
 Este enfoque de cascada es particularmente relevante para los Andes colombianos, donde la combinación de pendientes escarpadas, meteorización profunda de rocas ígneas y metamórficas, y regímenes de lluvia convectiva de alta intensidad reproduce muchas de las condiciones descritas para otras cadenas montañosas tropicales.
 
+## Umbrales de lluvia
+
+Un umbral es la condición de lluvia por encima de la cual aumenta la probabilidad de que se generen movimientos en masa y flujos. La forma más usada relaciona la intensidad media $I$ (mm/h) con la duración $D$ (h):
+
+$$
+I = \alpha\,D^{-\beta}
+$$
+
+Como referencias mundiales se citan $I = 14{,}82\,D^{-0.39}$ {cite}`caine_1980` e $I = 2{,}20\,D^{-0.44}$ {cite}`guzzetti_2008`, ambas para deslizamientos superficiales y flujos de detritos. Son umbrales mínimos regionales o mundiales y no sustituyen la calibración local. Las lluvias cortas y muy intensas favorecen flujos iniciados por escorrentía, mientras que las lluvias antecedentes largas favorecen los iniciados por deslizamientos {cite}`kaitna_causes_2024`.
+
+Los umbrales empíricos o estadísticos se derivan de las lluvias que produjeron (y las que no produjeron) eventos, y exigen registros densos y bien fechados. Los umbrales físicos acoplan un modelo de infiltración con uno de estabilidad y exigen propiedades del suelo. En alerta temprana se combinan con lluvia, nivel y caudal en tiempo real, con la limitación de que las cuencas torrenciales ofrecen muy poco tiempo de respuesta {cite}`kaitna_causes_2024`. En Colombia se ha mostrado que en la cascada entre ladera y cauce la lluvia acumulada necesaria depende de la pendiente de las laderas {cite}`arango_cascades_2025`, y los picos de ocurrencia de avenidas torrenciales coinciden con el fenómeno de La Niña {cite}`aristizabal_definicion_2020`.
+
 ## Modulación por el cambio climático
 
 Se espera que un clima más cálido conduzca a una intensificación del ciclo hidrológico. Los modelos climáticos globales generalmente predicen un aumento de la precipitación media global del 2–3% por cada grado Celsius de calentamiento {cite}`soden_2006`, fenómeno que puede explicarse por restricciones energéticas globales (Trenberth et al., 2009). 

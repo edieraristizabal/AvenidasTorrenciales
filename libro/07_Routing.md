@@ -177,6 +177,16 @@ El modelo ACS no requiere conocer el punto de inicio del flujo, que en muchos ca
 
 El método mostró buenos resultados, pero fue desarrollado y probado en un número limitado de casos de estudio,  por lo que su aplicabilidad puede depender de las condiciones locales de los sitios analizados. A pesar de estas limitaciones, el modelo ACS ha mostrado resultados prometedores al compararse con métodos tradicionales basados en el ángulo de alcance (*reach angle*).
 
+### Alcance en función del volumen y ángulo de sombra
+
+El ángulo de alcance disminuye al aumentar el volumen: los eventos grandes llegan proporcionalmente más lejos para la misma caída {cite}`corominas_angle_1996`. Para flujos de detritos, la distancia de recorrido $L$ (m) puede estimarse de forma preliminar a partir del volumen $V$ (m³) y el desnivel $H$ (m) como {cite}`rickenmann_empirical_1999`:
+
+$$
+L = 1.9\,V^{0.16}H^{0.83}
+$$
+
+El ángulo de sombra $\beta$ se mide entre el ápice del depósito de ladera (no la cicatriz) y el punto más distal alcanzado, $\tan\beta = H_t/L_t$. Se propuso para caídas de roca, con un mínimo empírico de 27,5°, y sirve para delimitar de manera preliminar la zona alcanzable por bloques al pie de un talud {cite}`evans_hungr_1993`. No debe aplicarse a flujos de detritos canalizados, que alcanzan ángulos mucho menores.
+
 ## Modelos empíricos basados en morfometría de cuenca
 
 Los modelos basados en física descritos en este capítulo requieren una cantidad considerable de parámetros de entrada. Como alternativa rápida y de bajo costo computacional para estimar la susceptibilidad y el tipo de proceso dominante esperado en el ápice de un abanico aluvial, se han desarrollado modelos empíricos basados en índices morfométricos calculados directamente a partir de un modelo digital de terreno (MDT).
@@ -193,7 +203,7 @@ donde $H$ es el relieve total de la cuenca (diferencia de altura entre el punto 
 
 Wilford et al. {cite}`wilford_2004` propusieron una metodología que cruza el índice de Melton con la longitud del canal principal y la pendiente del cauce o del abanico aluvial para predecir el proceso dominante esperado en el punto de entrega de sedimentos:
 
-- **Cuencas propensas a flujo de detritos**: típicamente cuencas pequeñas, escarpadas y confinadas, con $M_r > 0{,}6$ y pendiente del canal o del abanico superior a 30 %.
+- **Cuencas propensas a flujo de detritos**: típicamente cuencas pequeñas, escarpadas y confinadas, con $M_r > 0{,}6$ y longitud menor que 2,7 km (ver {doc}`C01_Morfometria`).
 - **Cuencas propensas a inundación de escombros (*debris flood*)**: cuencas transicionales, con $M_r$ entre 0,3 y 0,6 y pendientes de abanico intermedias.
 - **Cuencas propensas a inundaciones ordinarias o crecientes súbitas**: cuencas de mayor tamaño y menor relieve relativo, con $M_r < 0{,}3$ y abanicos de pendiente muy suave.
 
