@@ -34,6 +34,12 @@
 			background-color: #e0ecf8;
 		}
 
+		/* El tema de Reveal quita el borde inferior de la última fila */
+		.reveal table tbody tr:last-child th,
+		.reveal table tbody tr:last-child td {
+			border-bottom: 1px solid;
+		}
+
 		.highlight {
 			font-weight: bold;
 			color: #1a4e80;
@@ -245,13 +251,15 @@
 				</section>
 				<section>
 					<h3>El mismo evento visto desde la ladera</h3>
-					<video data-autoplay muted loop controls src="videos/nepal_china_2026_ladera.mp4" height="500"></video>
+					<video data-autoplay muted loop controls src="videos/nepal_china_2026_ladera.mp4"
+						height="500"></video>
 					<figcaption>Avance del flujo por el fondo del valle</figcaption>
 					<p class="ref">Video: autoría por confirmar. Evento: USGS (2026).</p>
 				</section>
 				<section>
 					<h3>Un bloque transportado por el flujo</h3>
-					<video data-autoplay muted loop controls src="videos/nepal_china_2026_bloque.mp4" height="480"></video>
+					<video data-autoplay muted loop controls src="videos/nepal_china_2026_bloque.mp4"
+						height="480"></video>
 					<figcaption>Bloque de gran tamaño arrastrado aguas abajo junto a zona poblada</figcaption>
 					<p class="ref">Video: autoría por confirmar. Evento: USGS (2026).</p>
 				</section>
@@ -272,7 +280,8 @@
 							all the processes of a <a
 								href="https://twitter.com/hashtag/debrisflow?src=hash&amp;ref_src=twsrc%5Etfw">#debrisflow</a>
 							of the El Dorado scar September 12, 2022 - heavy rain rates on scar at 8000 feet in 1 hour
-							<a href="https://t.co/ZApuQZ5FuP">pic.twitter.com/ZApuQZ5FuP</a></p>&mdash; Alex Tardy
+							<a href="https://t.co/ZApuQZ5FuP">pic.twitter.com/ZApuQZ5FuP</a>
+						</p>&mdash; Alex Tardy
 						Skiwxman (@SanDiegoWCMwx) <a
 							href="https://twitter.com/SanDiegoWCMwx/status/1584932858950320129?ref_src=twsrc%5Etfw">October
 							25, 2022</a>
@@ -335,12 +344,6 @@
 
 				</section>
 				<section>
-
-					<p class="big">«Los flujos de detritos están entre las amenazas naturales más peligrosas y
-						destructivas que afectan a los seres humanos».</p>
-					<p class="ref">Jakob &amp; Hungr (2005).</p>
-				</section>
-				<section>
 					<h2>¿Qué vamos a aprender?</h2>
 					<p><span class="tag">Reconocer</span> el fenómeno y sus evidencias en campo</p>
 					<p><span class="tag">Entender</span> la física: lluvia, sedimentos, reología</p>
@@ -352,9 +355,9 @@
 					<h3>Recorrido del curso</h3>
 					<table>
 						<tr>
-							<th>1–4</th>
-							<th>5–8</th>
-							<th>9–12</th>
+							<th>Entender el fenómeno</th>
+							<th>Entender la cuenca</th>
+							<th>Modelar</th>
 						</tr>
 						<tr>
 							<td><a href="#/s1">Introducción</a></td>
@@ -418,20 +421,15 @@
 					<p><span class="tag">Libro web</span> <a
 							href="https://edieraristizabal.github.io/AvenidasTorrenciales/libro/" target="_blank"
 							rel="noopener">edieraristizabal.github.io/AvenidasTorrenciales/libro</a></p>
-					<a href="https://edieraristizabal.github.io/AvenidasTorrenciales/libro/" target="_blank"
-						rel="noopener"><img src="images/portada_libro.jpg" alt="Portada del libro web"
-							style="max-height:260px;margin:8px 0 0"></a>
-					<p class="ref">Libro web: Aristizábal (2025).</p>
 				</section>
 				<section>
 					<h3>Salida de campo</h3>
-					<ul class="t">
+					<ul>
 						<li>Aplicar los criterios para identificar avenidas torrenciales</li>
 						<li>Caracterizar depósitos fluviotorrenciales</li>
 						<li>Levantar secciones de control</li>
 					</ul>
 					<p>Dos días y una noche, cuenca torrencial de Antioquia</p>
-					<p class="ref">Objetivos: formato de programa-asignatura 3007709, numeral 3.4.</p>
 				</section>
 				<section>
 					<h3>Programa</h3>
@@ -469,7 +467,7 @@
 				</section>
 				<section>
 					<h3>Bibliografía a utilizar</h3>
-					<ul class="t">
+					<ul>
 						<li>Jakob, McDougall &amp; Santi (2024). <em>Advances in Debris-flow Science and Practice</em>
 						</li>
 						<li>Jakob &amp; Hungr (2005). <em>Debris-flow Hazards and Related Phenomena</em></li>
@@ -3047,7 +3045,8 @@
 				<section>
 					<h3>Referencias</h3>
 					<ul class="bib">
-						<li>USGS (2026). <a href="https://www.usgs.gov/programs/landslide-hazards/science/2026-nepal-debris-avalanche-and-flash-flood">2026
+						<li>USGS (2026). <a
+								href="https://www.usgs.gov/programs/landslide-hazards/science/2026-nepal-debris-avalanche-and-flash-flood">2026
 								Nepal debris avalanche and flash flood</a>.</li>
 						<li>van den Bout, B., et al. (2018). Environ. Model. Softw. 105:1–16.</li>
 						<li>van Westen, C. J., &amp; Greiving, S. Multi-hazard risk assessment and decision making. En

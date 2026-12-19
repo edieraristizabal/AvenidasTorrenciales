@@ -15,28 +15,23 @@ El curso es teórico - práctico, en el cual se hace una revisión detallada del
 
 ## Contenido del curso
 
-* Introducción al curso\\
+Las lecturas son artículos del profesor; cada enlace lleva a la descarga o a la página del artículo.
 
-* Qué son las avenidas torrenciales?\\
-Lectura: []()
+* **Qué son las avenidas torrenciales?**<br>
+  Lectura: [Definición y clasificación (2020)](https://doi.org/10.15446/rcdg.v29n1.72612)
 
-* Susuceptibilidad a escala de cuenca\\
-Lectura: []()
+* **Dónde ocurren?**<br>
+  Lectura: [Cascadas torrenciales en montañas tropicales (2025)](https://doi.org/10.5194/nhess-25-3641-2025)
 
-* Reología de flujos\\
-Lectura: []()
+* **Susceptibilidad a escala de cuenca**<br>
+  Lectura: [Morfometría y aprendizaje automático (2021)](https://www.researchgate.net/publication/344776156)
 
-* Modelación de flujos torrenciales\\
-Lectura: []()
+* **Modelación de flujos torrenciales**<br>
+  Lectura: [Fricción basal en r.avaflow (2025)](https://www.researchgate.net/publication/393232399)<br>
+  Lectura: [Parámetros de Flow-R (2025, preprint)](https://www.researchgate.net/publication/383242779)
 
-* Guía metodologia en Colombia\\
-Lectura: []()
-
-* Evaluación del riesgo\\
-Lectura: []()
-
-* Medidas de mitigación\\
-Lectura: []()
+* **Guía metodológica en Colombia**<br>
+  Lectura: [Guía de avenidas torrenciales, SGC y Universidad Javeriana (2021)](https://libros.sgc.gov.co/index.php/editorial/catalog/book/75)
 
 
 ## Evaluación del curso
