@@ -183,6 +183,7 @@ References are managed via [references.bib](references.bib) (BibTeX). In-text ci
 
 Cada cambio al repositorio se anota aquí, el más reciente primero, con el formato `- **AAAA-MM-DD**: qué se cambió y por qué (archivos principales).` Esta sección es la memoria del curso entre sesiones: leerla antes de empezar a trabajar.
 
+- **2026-12-19**: En `index.md` se quitó el apartado «Evaluación del curso» y en «Libro guía» se puso el enlace al libro del curso.
 - **2026-12-19**: Edición del autor en la presentación: se retiró la sección «Lluvia y umbrales», se quitó la numeración de varios títulos y se eliminaron o fusionaron diapositivas de reología, propagación, evidencias, guía del SGC y referencias. Pendiente: el enlace a `#/s7` en «Recorrido del curso» quedó sin destino.
 - **2026-12-19**: En las diapositivas finales sobre intensidad de flujo se agregaron las figuras 57, 58, 59 y 74 de la guía SGC (2026), CC BY 4.0, recortadas en `html/images/sgc2026/`. Pendiente: la figura 74 no coincide visualmente con la tabla de categorías (guía, tablas 26 a 28).
 - **2026-12-19**: En la presentación, la diapositiva «Números hidráulicos y tipos de flujo» tiene una tabla con nombre, ecuación, significado sencillo y uso de Froude, Reynolds, Bingham, Savage, Bagnold y fricción.

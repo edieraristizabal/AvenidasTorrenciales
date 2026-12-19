@@ -34,20 +34,5 @@ Las lecturas son artículos del profesor; cada enlace lleva a la descarga o a la
   Lectura: [Guía de avenidas torrenciales, SGC y Universidad Javeriana (2021)](https://libros.sgc.gov.co/index.php/editorial/catalog/book/75)
 
 
-## Evaluación del curso
-
-
 ## Libro guía
-
-
-
- 
-
-
-
-
-
-
-
-
-
+[Ir al libro del curso...](https://edieraristizabal.github.io/AvenidasTorrenciales/libro/)
