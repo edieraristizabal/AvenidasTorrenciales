@@ -45,8 +45,110 @@ Un criterio muy usado combina el índice de Melton con la longitud de la cuenca 
 | Inundación de detritos | mayor que 0,6 | 2,7 km o más |
 | Flujo de detritos | mayor que 0,6 | menor que 2,7 km |
 
-Estos límites se calibraron en Columbia Británica y deben verificarse localmente. Durante eventos de muy alta magnitud, cuencas clasificadas como de creciente pueden producir inundaciones de detritos {cite}`brenna_geomorphic_2023`. En los Andes colombianos se han explorado criterios morfométricos propios para cuencas propensas a avenidas torrenciales {cite}`arango_morphometrical_2021`.
+Estos límites se calibraron en Columbia Británica y deben verificarse localmente. Durante eventos de muy alta magnitud, cuencas clasificadas como de creciente pueden producir inundaciones de detritos {cite}`brenna_geomorphic_2023`.
 
-## Uso en la guía del Servicio Geológico Colombiano
+## Morfometría de cuencas torrenciales en los Andes colombianos
 
-La guía del SGC emplea la morfometría dentro de una evaluación preliminar de torrencialidad que además considera la historia de eventos, los depósitos, los procesos en las laderas, la escorrentía, las intervenciones antrópicas y el material leñoso. Para las cuencas del grupo torrencial reporta áreas entre 0,22 y 18,68 km², órdenes de cauce entre 2 y 4, índices de Melton entre 0,01 y 0,92 y densidades de drenaje entre 0,75 y 4,21, y pide subdividir las cuencas de más de 20 km² {cite}`sgc_avenidas_2026`. El detalle se presenta en el capítulo {doc}`21_GuiaSGC`.
+La susceptibilidad a flujos torrenciales a escala de cuenca es un paso necesario para priorizar las zonas donde se requieren mapas de amenaza y riesgo, y en la región Andina colombiana, donde estos fenómenos son frecuentes y destructivos, se ha estudiado poco. {cite:t}`arango_morphometrical_2021` analizaron cuencas de montaña del norte de los Andes colombianos con parámetros morfométricos y técnicas de aprendizaje automático. Los parámetros se agrupan en cuatro familias (red de drenaje, geometría de la cuenca, textura del drenaje y relieve), y con varios métodos estadísticos de selección de variables se escogieron los de mayor relación con la condición torrencial.
+
+```{figure} images/arango2021/fig1.png
+:width: 65%
+:name: fig-arango-1
+
+Localización de las cuencas torrenciales (puntos negros) y no torrenciales (anillos). Fuente: {cite:t}`arango_morphometrical_2021`, fig. 1. © Springer Nature.
+```
+
+En las figuras siguientes, T identifica las cuencas torrenciales y nT las no torrenciales. Las medianas que se mencionan son valores aproximados leídos de los diagramas de cajas, y las distribuciones se traslapan, de modo que ninguna funciona por sí sola como umbral.
+
+### Geometría de la cuenca
+
+El área de los dos grupos es parecida, pero las cuencas torrenciales tienden a ser más alargadas: su factor de forma mediano es cercano a 0,14 frente a 0,19, y su relación de elongación cercana a 0,42 frente a 0,49.
+
+```{figure} images/arango2021/fig4.png
+:width: 90%
+:name: fig-arango-4
+
+Parámetros de geometría de las cuencas torrenciales (T) y no torrenciales (nT). Fuente: {cite:t}`arango_morphometrical_2021`, fig. 4. © Springer Nature.
+```
+
+### Textura del drenaje
+
+A los índices de la sección anterior se suma la constante de mantenimiento del canal, el inverso de la densidad de drenaje, que expresa el área necesaria para sostener una unidad de longitud de cauce:
+
+$$
+C = \frac{1}{D_d} = \frac{A}{\sum_i L_i}
+$$
+
+Las cuencas torrenciales muestran menor densidad de drenaje (mediana cercana a 0,75 frente a 1,4 km/km²) y, en consecuencia, mayor constante de mantenimiento (cerca de 1,3 frente a 0,7 km²/km).
+
+```{figure} images/arango2021/fig5.png
+:width: 90%
+:name: fig-arango-5
+
+Parámetros de textura del drenaje. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 5. © Springer Nature.
+```
+
+### Relieve
+
+La relación de relieve ofrece el contraste más claro, con una mediana cercana a 0,13 en las cuencas torrenciales y a 0,05 en las no torrenciales. El relieve total y el índice de Melton también son mayores en el primer grupo (cerca de 2,0 frente a 1,5 km, y de 0,33 frente a 0,24), aunque con más traslape, y la pendiente media de la cuenca casi no los diferencia.
+
+```{figure} images/arango2021/fig6.png
+:width: 90%
+:name: fig-arango-6
+
+Parámetros de relieve. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 6. © Springer Nature.
+```
+
+### Selección de variables y clasificación
+
+Muchos parámetros morfométricos están correlacionados entre sí, por lo que no aportan información independiente. La matriz de correlación permite identificar las redundancias antes de construir los modelos.
+
+```{figure} images/arango2021/fig7.png
+:width: 85%
+:name: fig-arango-7
+
+Matriz de correlación entre los parámetros morfométricos, agrupados por familia. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 7. © Springer Nature.
+```
+
+Según los resultados, las características de relieve y de textura del drenaje son las más importantes para estudiar la susceptibilidad torrencial, y dentro de ellas ocupan los primeros lugares la relación de relieve y la constante de mantenimiento del canal. La figura siguiente compara las distribuciones de estas dos variables, del relieve y del factor de forma.
+
+```{figure} images/arango2021/fig9.png
+:width: 90%
+:name: fig-arango-9
+
+Distribución de la relación de relieve, la constante de mantenimiento del canal, el relieve y el factor de forma. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 9. © Springer Nature.
+```
+
+En el plano de componentes principales construido con esas cuatro variables, los dos grupos de cuencas tienden a separarse, principalmente a lo largo del eje asociado a la relación de relieve. La curva de aprendizaje muestra un puntaje de prueba que se estabiliza cerca de 0,85.
+
+```{figure} images/arango2021/fig10.png
+:width: 75%
+:name: fig-arango-10
+
+Componentes principales de las cuatro variables seleccionadas. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 10. © Springer Nature.
+```
+
+```{figure} images/arango2021/fig11.png
+:width: 70%
+:name: fig-arango-11
+
+Curva de aprendizaje, con los puntajes de entrenamiento y de prueba. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 11. © Springer Nature.
+```
+
+### El índice de Melton en los Andes
+
+El índice de Melton tiene buena capacidad de predicción, pero los umbrales propuestos en la literatura no son válidos en los Andes colombianos {cite}`arango_morphometrical_2021`. Al superponer los límites de {cite:t}`wilford_2004` se observan cuencas torrenciales con $M<0{,}3$, en el campo de las crecientes, y cuencas no torrenciales con $M>0{,}3$. Para un mismo valor de área, orden de la cuenca o índice de Melton, las cuencas torrenciales tienden a tener mayor relación de relieve, por lo que conviene usar el índice junto con ella.
+
+```{figure} images/arango2021/fig12.png
+:width: 75%
+:name: fig-arango-12
+
+Índice de Melton y longitud de la cuenca, con los campos de crecientes, inundaciones de detritos y flujos de detritos. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 12. © Springer Nature.
+```
+
+```{figure} images/arango2021/fig13.png
+:width: 100%
+:name: fig-arango-13
+
+Relación de relieve frente al área, el orden de la cuenca y el índice de Melton. Fuente: {cite:t}`arango_morphometrical_2021`, fig. 13. © Springer Nature.
+```

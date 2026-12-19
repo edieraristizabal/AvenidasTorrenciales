@@ -14,10 +14,22 @@ El componente aguas arriba, $D_{up}$, resume la capacidad del área aportante pa
 
 El índice describe conectividad potencial relativa, no volúmenes de sedimento. Sus valores dependen de la resolución del modelo de elevación y del objetivo elegido, por lo que no son comparables entre estudios sin esa información, y debe contrastarse con evidencia de campo {cite}`heckmann_2018`.
 
+En la práctica, el índice permite distinguir qué fuentes de sedimento pueden alimentar un flujo. En la cuenca de Les Étançons (Alpes franceses), afectada por la inundación de detritos de La Bérarde en junio de 2024, se cruzó el inventario de materiales disponibles con el índice de conectividad calculado hacia el ápice del abanico {cite}`filhol_2026`.
+
+```{figure} https://nhess.copernicus.org/articles/26/6539/2026/nhess-26-6539-2026-f11-web.png
+:width: 100%
+
+(a) Material suelto disponible y glaciares, (b) índice de conectividad de {cite:t}`cavalli_2013` y (c) valor medio del índice en las áreas fuente. Fuente: {cite:t}`filhol_2026`, fig. 11, CC BY 4.0.
+```
+
+Un procedimiento más sencillo consiste en delimitar las áreas sin vegetación y separar las que están conectadas con el cauce de las desconectadas, para estimar el área que contribuye con sedimento {cite}`morel_2023`.
+
+```{figure} https://nhess.copernicus.org/articles/23/1769/2023/nhess-23-1769-2023-f05-web.png
+:width: 70%
+
+Áreas sin vegetación conectadas y desconectadas en la cuenca del torrente Ebron (Francia). Fuente: {cite:t}`morel_2023`, fig. 5, CC BY 4.0.
+```
+
 ## Cuencas limitadas e ilimitadas en sedimento
 
 Las cuencas limitadas por suministro requieren que el cauce se recargue antes de producir un nuevo flujo, de modo que la magnitud depende del material acumulado. En las cuencas ilimitadas en suministro puede haber flujo cada vez que se supera el umbral de lluvia, y la magnitud depende sobre todo de la tormenta {cite}`bovis_jakob_1999`. Un incendio o un sismo pueden volver temporalmente ilimitada una cuenca limitada {cite}`stoffel_2024`. La respuesta de cada tipo de cuenca ante el cambio climático se discute en el capítulo {doc}`02_Hidrometeorologia`.
-
-## Del mapa de conectividad a la amenaza
-
-Para la evaluación de amenaza conviene cruzar tres elementos: dónde hay sedimento disponible, qué tan conectado está con la red de drenaje y cuánto puede incorporar el flujo en su recorrido. El último se trata en el capítulo {doc}`02_Entrainment`.
