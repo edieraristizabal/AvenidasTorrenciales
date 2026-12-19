@@ -183,6 +183,10 @@ References are managed via [references.bib](references.bib) (BibTeX). In-text ci
 
 Cada cambio al repositorio se anota aquí, el más reciente primero, con el formato `- **AAAA-MM-DD**: qué se cambió y por qué (archivos principales).` Esta sección es la memoria del curso entre sesiones: leerla antes de empezar a trabajar.
 
+- **2026-12-19**: Sección 6 (morfometría) de la presentación ampliada con nueve diapositivas de Arango et al. (2021), Natural Hazards 105:983 (figuras 1, 4, 5, 6, 7, 9 a 13, copiadas desde Springer a `html/images/arango2021/`, con derechos de Springer Nature) y la constante de mantenimiento del canal en la tabla de drenaje. El texto se basa en el resumen y las figuras; falta contrastarlo con el PDF completo.
+- **2026-12-19**: En la presentación se agregaron figuras de Arango-Carmona et al. (2025), NHESS 25:3641, CC BY 4.0, enlazadas desde la revista: fig. 3 en «¿Dónde ocurren?», y diapositivas nuevas con la fig. 5 (sección 3), la fig. 1 (sección 4) y la fig. 8 (sección 7).
+- **2026-12-19**: En la presentación, la diapositiva «Tránsito» pasa a «Tránsito en ladera» y se agregó después «Tránsito en cauce» (lahar en Santiaguito, foto de Jeff Marso, USGS, del tablero de Pinterest).
+- **2026-12-19**: En la presentación, las dos familias de etiquetas de la clasificación tienen colores distintos (clases `familia-a` y `familia-b` en `html/AvenidasTorrenciales.html`).
 - **2026-12-19**: En `index.md` se eliminaron los temas «Evaluación del riesgo» y «Medidas de mitigación», y en la guía en Colombia la lectura pasa a ser la guía SGC y Universidad Javeriana (2021), enlazada al catálogo de libros del SGC (el PDF local pesa 384 MB y no se sube).
 - **2026-12-19**: Página del curso (`index.md`): cada tema del contenido tiene lecturas del profesor con nombre corto y enlace (DOI o ResearchGate), tomadas de su perfil y de su página personal. Pendiente: la lista de temas sigue la estructura anterior, no las 12 secciones de la presentación.
 - **2026-12-19**: En la presentación, las tablas vuelven a mostrar la línea inferior (el tema de Reveal la quitaba en la última fila); regla CSS en `html/AvenidasTorrenciales.html`.
